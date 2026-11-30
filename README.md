@@ -17,9 +17,9 @@ hardened with [`zizmor`](https://docs.zizmor.sh).
 - Dependabot is enabled to automatically bump Rust and GitHub actions dependencies monthly.
 - There are 1 pull request template and 2 issues templates for bug reports and feature requests.
 - Proper lints for code maintainability are added to `Cargo.toml`.
-- If you need to publish crates to `crates.io`, you can use the `just publish` command,
-  and it will be automatically triggered by CI on every new tag release.
-  You just need to add a crates.io token to the `CARGO_REGISTRY_TOKEN` repository secret variable.
+- If you need to publish crates to `crates.io`, you can use the `just publish` command
+  with a crates.io token in the `CARGO_REGISTRY_TOKEN` environment variable.
+  CI does not publish crates: pushing a `v*` tag only creates a GitHub release.
 
 This template has a lot of `CHANGEME` placeholders that you should replace with your own values, as well as URLs pointing to the `rust-template` project.
 Please do a repository-wide search and replace all occurrences of `CHANGEME` and `rust-template` with your own values.
